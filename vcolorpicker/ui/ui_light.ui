@@ -41,7 +41,6 @@ QLineEdit{
 	color: #000;
 	background-color: #bbb;
 	border: 2px solid #bbb;
-	border-radius: 5px;
 	selection-color: rgb(16, 16, 16);
 	selection-background-color: rgb(221, 51, 34);
 	font-family: Segoe UI;
@@ -54,7 +53,6 @@ QLineEdit::focus{
 /* PUSH BUTTON */
 QPushButton{
 	border: 2px solid #777;
-	border-radius: 5px;
 	font-family: Segoe UI;
 	font-size: 9pt;
 	font-weight: bold;
@@ -92,8 +90,8 @@ QPushButton:pressed{
     <widget class="QFrame" name="drop_shadow_frame">
      <property name="styleSheet">
       <string notr="true">QFrame{
-background-color: #eee;
-border-radius: 10px;
+background-color: #fff;
+
 }</string>
      </property>
      <property name="frameShape">
@@ -104,7 +102,7 @@ border-radius: 10px;
      </property>
      <layout class="QVBoxLayout" name="verticalLayout_3">
       <property name="spacing">
-       <number>10</number>
+       <number>8</number>
       </property>
       <property name="leftMargin">
        <number>0</number>
@@ -123,7 +121,7 @@ border-radius: 10px;
         <property name="minimumSize">
          <size>
           <width>0</width>
-          <height>32</height>
+          <height>30</height>
          </size>
         </property>
         <property name="styleSheet">
@@ -216,8 +214,6 @@ border-radius: 10px;
            <property name="styleSheet">
             <string notr="true">QPushButton{
 	border: none;
-	background-color: #888;
-	border-radius: 8px
 }
 QPushButton:hover{
 	background-color: #444;
@@ -247,7 +243,7 @@ QPushButton:hover{
          <enum>Qt::LeftToRight</enum>
         </property>
         <property name="styleSheet">
-         <string notr="true">border-radius: 4px</string>
+         <string notr="true"/>
         </property>
         <property name="frameShape">
          <enum>QFrame::StyledPanel</enum>
@@ -266,7 +262,7 @@ QPushButton:hover{
           <number>0</number>
          </property>
          <property name="rightMargin">
-          <number>10</number>
+          <number>2</number>
          </property>
          <property name="bottomMargin">
           <number>0</number>
@@ -315,11 +311,20 @@ background-color: qlineargradient(x1:1, x2:0, stop:0 hsl(0%,100%,50%), stop:1 rg
             </property>
             <item>
              <widget class="QFrame" name="black_overlay">
+              <property name="minimumSize">
+               <size>
+                <width>200</width>
+                <height>200</height>
+               </size>
+              </property>
+              <property name="maximumSize">
+               <size>
+                <width>200</width>
+                <height>200</height>
+               </size>
+              </property>
               <property name="styleSheet">
-               <string notr="true">background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 0), stop:1 rgba(0, 0, 0, 255));
-border-radius: 4px;
-
-</string>
+               <string notr="true">background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 0), stop:1 rgba(0, 0, 0, 255));</string>
               </property>
               <property name="frameShape">
                <enum>QFrame::StyledPanel</enum>
@@ -405,7 +410,7 @@ border-radius: 5px;</string>
           <widget class="QFrame" name="frame_2">
            <property name="minimumSize">
             <size>
-             <width>40</width>
+             <width>38</width>
              <height>0</height>
             </size>
            </property>
@@ -434,8 +439,7 @@ border-radius: 5px;</string>
              </size>
             </property>
             <property name="styleSheet">
-             <string notr="true">background-color: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(255, 0, 0, 255), stop:0.166 rgba(255, 255, 0, 255), stop:0.333 rgba(0, 255, 0, 255), stop:0.5 rgba(0, 255, 255, 255), stop:0.666 rgba(0, 0, 255, 255), stop:0.833 rgba(255, 0, 255, 255), stop:1 rgba(255, 0, 0, 255));
-border-radius: 5px;</string>
+             <string notr="true">background-color: qlineargradient(spread:pad, x1:0, y1:1, x2:0, y2:0, stop:0 rgba(255, 0, 0, 255), stop:0.166 rgba(255, 255, 0, 255), stop:0.333 rgba(0, 255, 0, 255), stop:0.5 rgba(0, 255, 255, 255), stop:0.666 rgba(0, 0, 255, 255), stop:0.833 rgba(255, 0, 255, 255), stop:1 rgba(255, 0, 0, 255));</string>
             </property>
             <property name="frameShape">
              <enum>QFrame::StyledPanel</enum>
@@ -504,7 +508,7 @@ border-radius: 5px;</string>
            </property>
            <property name="maximumSize">
             <size>
-             <width>120</width>
+             <width>110</width>
              <height>200</height>
             </size>
            </property>
@@ -532,13 +536,13 @@ border-radius: 5px;</string>
              <number>5</number>
             </property>
             <property name="leftMargin">
-             <number>15</number>
+             <number>4</number>
             </property>
             <property name="topMargin">
              <number>10</number>
             </property>
             <property name="rightMargin">
-             <number>15</number>
+             <number>8</number>
             </property>
             <property name="bottomMargin">
              <number>1</number>
@@ -644,7 +648,7 @@ background-color: rgb(0, 0, 0);</string>
             <item row="5" column="1">
              <widget class="QLineEdit" name="hex">
               <property name="text">
-               <string>ffffff</string>
+               <string>AAAAAA</string>
               </property>
               <property name="alignment">
                <set>Qt::AlignCenter</set>
@@ -678,12 +682,17 @@ background-color: rgb(0, 0, 0);</string>
           <verstretch>0</verstretch>
          </sizepolicy>
         </property>
-        <property name="styleSheet">
-         <string notr="true">QFrame{
-background-color: #ccc;
-padding: 5px
-}
-</string>
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>30</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>16777215</width>
+          <height>30</height>
+         </size>
         </property>
         <property name="frameShape">
          <enum>QFrame::StyledPanel</enum>
@@ -691,9 +700,9 @@ padding: 5px
         <property name="frameShadow">
          <enum>QFrame::Raised</enum>
         </property>
-        <layout class="QHBoxLayout" name="horizontalLayout_3">
+        <layout class="QVBoxLayout" name="verticalLayout_4">
          <property name="spacing">
-          <number>10</number>
+          <number>0</number>
          </property>
          <property name="leftMargin">
           <number>100</number>
